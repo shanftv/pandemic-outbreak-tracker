@@ -16,7 +16,7 @@ matplotlib>=3.7.0
 seaborn>=0.12.0
 
 # Kaggle API
-kaggle>=1.5.0
+kaggle>=2.1.0
 
 # ============================================
 # Web API Framework
